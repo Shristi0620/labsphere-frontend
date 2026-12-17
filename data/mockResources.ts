@@ -1,0 +1,75 @@
+import { LabResource } from '@/types/lab';
+
+export const MOCK_RESOURCES: LabResource[] = [
+  {
+    id: 'res-101',
+    name: 'Digital Storage Oscilloscope (100 MHz)',
+    category: 'Equipment',
+    labLocation: 'Electronics & Circuits Lab — Block B, Room 204',
+    specifications: '2-channel, 1 GS/s sample rate, includes passive probes',
+    totalQuantity: 8,
+    availableQuantity: 5,
+    requiresApproval: false,
+    accessibility: {
+      stepFreeEntry: 'yes',
+      adjustableWorkstations: 'yes',
+      notes: 'Front bench height adjustable via motorized control',
+    },
+  },
+  {
+    id: 'res-102',
+    name: 'Embedded Systems & Robotics Bay',
+    category: 'Laboratory',
+    labLocation: 'Mechatronics Wing — Ground Floor, Room 012',
+    specifications: 'Workbenches, power supplies, soldering stations, logic analyzers',
+    totalQuantity: 12,
+    availableQuantity: 4,
+    requiresApproval: true,
+    accessibility: {
+      stepFreeEntry: 'yes',
+      adjustableWorkstations: 'unknown',
+    },
+  },
+  {
+    id: 'res-103',
+    name: 'PLA Filament Spool (1.75 mm, 1 kg)',
+    category: 'Consumable',
+    labLocation: 'Rapid Prototyping & Makerspace — Block C, Room 105',
+    specifications: 'Matte black PLA, dry-stored, issued per spool (no return required)',
+    totalQuantity: 15,
+    availableQuantity: 9,
+    requiresApproval: false,
+    accessibility: {
+      stepFreeEntry: 'yes',
+      adjustableWorkstations: 'no',
+    },
+  },
+  {
+    id: 'res-104',
+    name: 'Precision Optical & Photonics Room',
+    category: 'Room',
+    labLocation: 'Applied Physics Annex — Level 3, Room 308',
+    specifications: 'Vibration-isolated optical tables, blackout curtains, laser safety interlock',
+    totalQuantity: 2,
+    availableQuantity: 1,
+    requiresApproval: true,
+    accessibility: {
+      stepFreeEntry: 'unknown',
+      adjustableWorkstations: 'unknown',
+    },
+  },
+  {
+    id: 'res-105',
+    name: 'STM32 & Sensor Starter Kit',
+    category: 'Reusable Component',
+    labLocation: 'Microcontrollers Lab — Block B, Room 110',
+    specifications: 'MCU board, breadboard, jumper wires, ultrasonic & gas sensors',
+    totalQuantity: 20,
+    availableQuantity: 0,
+    requiresApproval: false,
+    accessibility: {
+      stepFreeEntry: 'yes',
+      adjustableWorkstations: 'yes',
+    },
+  },
+];
